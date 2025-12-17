@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Leaderboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>🏆 Leaderboard</h1>
+
+  <div class="card">
+    <% if (leaderboard.length === 0) { %>
+      <p>Belum ada hasil. Masak dulu ya!</p>
+    <% } else { %>
+      <ol>
+        <% leaderboard.forEach((r, i) => { %>
+          <li>
+            <b><%= r.chefName %></b> — Score: <b><%= r.score %></b>
+            <span class="grade <%= r.grade %>"><%= r.grade %></span>
+            (Tool: <%= r.toolName %>)
+          </li>
+        <% }) %>
+      </ol>
+    <% } %>
+
+    <a class="btn" href="/chefs">🍳 Masak lagi</a>
+  </div>
+</body>
+</html>

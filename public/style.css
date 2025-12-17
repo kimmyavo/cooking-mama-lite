@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    padding: 40px;
+    background: linear-gradient(135deg, #ff9ad5, #ffe066);
+    color: #4a154b;
+  }
+  
+  /* Judul */
+  h1 {
+    text-align: center;
+    color: #c9186b;
+    margin-bottom: 10px;
+  }
+  
+  h2 {
+    color: #7a1f5c;
+  }
+  
+  /* Card container */
+  .card {
+    background: #fff0f6;
+    border-radius: 18px;
+    padding: 24px;
+    max-width: 520px;
+    margin: 30px auto;
+    box-shadow: 0 10px 25px rgba(201, 24, 107, 0.25);
+  }
+  
+  /* Form */
+  label {
+    font-weight: 600;
+    display: block;
+    margin-top: 12px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 2px solid #ffb3d9;
+    margin-top: 6px;
+    outline: none;
+  }
+  
+  input:focus {
+    border-color: #ff6fb5;
+  }
+  
+  /* Button */
+  button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(135deg, #ff4fa3, #ffd43b);
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+  }
+  
+  button:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Grade badge */
+  .grade {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 800;
+    margin-left: 6px;
+  }
+  
+  .grade.S {
+    background: #ffd43b;
+    color: #7a5c00;
+  }
+  
+  .grade.A {
+    background: #ffb3d9;
+    color: #7a1f5c;
+  }
+  
+  .grade.B {
+    background: #ffe8a1;
+  }
+  
+  .grade.C {
+    background: #ff6b6b;
+    color: white;
+  }
+  
+  /* Link */
+  a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #c9186b;
+  }
+  

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pilih Chef</title>
+  <link rel="stylesheet" href="/style.css?v=1">
+</head>
+<body>
+  <h1>👩‍🍳 Pilih Chef</h1>
+
+  <div class="container">
+    <div class="grid">
+      <% chefs.forEach(c => { %>
+        <div class="card">
+          <div class="title">🍓 <%= c.name %></div>
+          <div class="stats">
+            Skill: <b><%= c.skill %></b><br/>
+            Specialty: <b><%= c.specialty %></b>
+          </div>
+          <div class="cta">
+            <span class="small">Click to Cook</span>
+            <a class="btn" href="/cook?chefId=<%= c.id %>">Pilih</a>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+
+    <div class="panel">
+      <a class="btn" href="/leaderboard">🏆 Lihat Ranking</a>
+    </div>
+  </div>
+</body>
+</html>

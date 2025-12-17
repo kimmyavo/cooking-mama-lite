@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cooking Mama Lite</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>🍳 Cooking Mama Lite</h1>
+
+  <h2>Masak Menu</h2>
+  <form method="POST" action="/cook">
+    <label>Nama Chef:</label><br />
+    <input type="text" name="chefName" required /><br /><br />
+
+    <label>Waktu Terlambat (detik):</label><br />
+    <input type="number" name="timeDiff" required /><br /><br />
+
+    <label>Makanan Gosong (0–10):</label><br />
+    <input type="number" name="burnLevel" min="0" max="10" required /><br /><br />
+
+    <label>Cleanliness (0–100):</label><br />
+<input type="number" name="cleanliness" min="0" max="100" required /><br /><br />
+
+<label>Ingredient Accuracy (0–100):</label><br />
+<input type="number" name="ingredientAccuracy" min="0" max="100" required /><br /><br />
+
+    <button type="submit">Masak!</button>
+  </form>
+</body>
+</html>

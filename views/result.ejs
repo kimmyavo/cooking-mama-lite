@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hasil Masak</title>
+  <!-- HUBUNGKAN CSS -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <h1>🍳 Hasil Masak</h1>
+
+  <!-- CARD PINK -->
+  <div class="card">
+
+    <p><b>Nama Chef:</b> <%= chefName %></p>
+    <p><b>Score:</b> <%= score %></p>
+
+    <p>
+      <b>Grade:</b>
+      <span class="grade <%= grade %>"><%= grade %></span>
+    </p>
+
+    <h3>Detail Input</h3>
+    <ul>
+      <li>Time Diff: <%= timeDiff %> detik</li>
+      <li>Burn Level: <%= burnLevel %> / 10</li>
+      <li>Cleanliness: <%= cleanliness %> / 100</li>
+      <li>Ingredient Accuracy: <%= ingredientAccuracy %> / 100</li>
+    </ul>
+
+    <h3>Saran Perbaikan</h3>
+    <p><b>Fokus latihan:</b> <%= weakest %></p>
+    <p><%= tip %></p>
+
+    <a href="/">⬅ Masak lagi</a>
+
+  </div>
+
+</body>
+</html>

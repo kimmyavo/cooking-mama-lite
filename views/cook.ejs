@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Masak</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>🍳 Masak Bareng <%= chef.name %></h1>
+
+  <div class="card">
+    <p><b>Chef:</b> <%= chef.name %> (Skill: <%= chef.skill %>, Specialty: <%= chef.specialty %>)</p>
+
+    <form method="POST" action="/cook">
+      <input type="hidden" name="chefId" value="<%= chef.id %>" />
+
+      <label>Pilih Tool</label>
+      <select name="toolId" required style="width:100%;padding:10px;border-radius:12px;">
+        <% tools.forEach(t => { %>
+          <option value="<%= t.id %>"><%= t.name %> (+<%= Math.round(t.bonus*100) %>% <%= t.bonusType %>)</option>
+        <% }) %>
+      </select>
+
+      <label>Time Diff (0–120 detik)</label>
+      <input type="number" name="timeDiff" min="0" max="120" required />
+
+      <label>Burn Level (0–10)</label>
+      <input type="number" name="burnLevel" min="0" max="10" required />
+
+      <label>Cleanliness (0–100)</label>
+      <input type="number" name="cleanliness" min="0" max="100" required />
+
+      <label>Ingredient Accuracy (0–100)</label>
+      <input type="number" name="ingredientAccuracy" min="0" max="100" required />
+
+      <button type="submit">Submit & Score</button>
+    </form>
+
+    <a href="/chefs">⬅ Ganti Chef</a>
+  </div>
+</body>
+</html>
